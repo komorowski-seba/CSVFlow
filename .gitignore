@@ -1,0 +1,18 @@
+﻿# Zależności (najważniejsze - zajmują dużo miejsca)
+node_modules/
+
+# Skompilowane pliki wynikowe (zależnie od wybranego bundlera)
+out/
+dist/
+
+# Paczki instalacyjne wtyczki (.vsix)
+*.vsix
+
+# Pliki cache i logi
+.vscode-test/
+*.log
+npm-debug.log*
+
+# Pliki systemowe (Windows / macOS)
+.DS_Store
+Thumbs.db
